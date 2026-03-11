@@ -1,0 +1,38 @@
+section {
+            padding: 50px 40px;
+            border-bottom: 1px solid #eee;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+.info-card{
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        .info-card {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            background: #6510cd;;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+  header {
+            background: #6510cd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+       <h1>Hugging Faces Spaces</h1>
+    </header>
+    <section id="about">
+            <div class="about-content">
+                <div class="info-card">
+                    <h3>Ce que c'est:</h3>
+                   <p>Hugging Face Spaces est un service d'hébergement d'applications interactives, intégré à l'écosystème Hugging Face (la plus grande plateforme communautaire pour les modèles d'IA open-source). Chaque "Space" est essentiellement un dépôt Git qui s'exécute automatiquement sur des serveurs cloud.</p>
+             
+           </div>
+           <section id="about-content">
+            <div class="info-card">
+                <h3>Comment ça fonctionne techniquement ?</h3>
+                <p>Les Spaces fonctionnent en utilisant un dépôt Git. Chaque fois que vous pousserez des modifications dans le dépôt, les serveurs cloud de Hugging Face détecteront ces changements et mettront à jour l'application en conséquence:</p>
+                <p>Détecte le type de SDK utilisé (Gradio, Streamlit, Docker, ou Static)</p>
+                <p>Construit un environnement automatiquement (installe les dépendances depuis requirements.txt)</p>
+                <p>Lance ton application dans un conteneur isolé</p>
+                <p>Expose une URL publique accessible à tout le monde</p>
+            </div>
+
+           </section>
+           <section id="about">
+            <div class="info-card">
+                <h3>Les types de Spaces</h3>
+                <p>Gradio pour les Démos IA rapides (formulaires, images, audio) avec le language Python</p>
+                <p>Streamlit pour les Dashboards et applications data avec le language Python</p>
+                <p>DockerTout type d'app (Flask, FastAPI, Node.js...)Tout</p>
+                <p>Static pour les sites web statiques</p>
+
+            </div>
+
+           </section>
+           <section id="about">
+            <div class="info-card">
+                <h3>Pourquoi utiliser Hugging Face Spaces ?</h3>
+                <p>Facilité d'utilisation : Pas besoin de configurer des serveurs ou des conteneurs, Hugging Face s'occupe de tout.</p>
+                <p>Intégration avec l'écosystème Hugging Face : Accès facile à une large gamme de modèles d'IA pré-entraînés et à une communauté active.</p>
+                <p>Partage rapide : Partagez vos applications avec une URL publique en quelques minutes.</p>
+                <p>Gratuit pour les projets open-source : Idéal pour les développeurs individuels et les petites équipes qui souhaitent partager leurs créations sans frais.</p>
+
+            </div>
+
+           </section>
+           <section id="about">
+            <div class="info-card">
+                <h3>Les limites importantes à connaître</h3>
+                <p>Pas de base de données persistante nativement : SQLite se réinitialise à chaque redémarrage</p>
+                <p>Pas de stockage de fichiers permanent : il faut utiliser le Hub Hugging Face ou une DB externe</p>
+                <p>CPU limité :pas adapté à des traitements lourds en temps réel</p>
+                <p>Secrets/variables d'environnement : gérables via l'interface (pour cacher les clés API)</p>
+
+
+            </div>
+           </section>
+<footer>
+            <p>© 2026 - Hugging Faces Spaces Veille</p>
+            <p style="margin-top: 10px; opacity: 0.8;"></p>
+        </footer>
+
+</body>
+</html>
